@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-=# Hi, I'm Harmless 👋
+
 
 o First-year B.E. Computer Science and Engineering student, specialising in Cybersecurity.  
 

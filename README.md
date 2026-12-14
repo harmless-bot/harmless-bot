@@ -1,36 +1,57 @@
-![Divyanshu Rai • Security research, systems and macOS](./signal.svg)
+![Divyanshu Rai, aka harmless-bot. A neon torus knot rotates beside an animated equalizer.](./orbit.gif)
 
-<div align="center">
+<p align="center">
+  <a href="https://divyanshurai-harmless-bot.vercel.app"><b>PORTFOLIO ↗</b></a>　 / 　
+  <a href="https://divyanshurai-harmless-bot.vercel.app/#research">RESEARCH</a>　 / 　
+  <a href="https://www.linkedin.com/in/divyanshu-rai-491895374/">LINKEDIN</a>　 / 　
+  <a href="mailto:divyanshurai922@gmail.com">EMAIL</a>
+</p>
 
-[**Portfolio ↗**](https://divyanshurai-harmless-bot.vercel.app)　·　[Research](https://divyanshurai-harmless-bot.vercel.app/#research)　·　[LinkedIn](https://www.linkedin.com/in/divyanshu-rai-491895374/)　·　[Email](mailto:divyanshurai922@gmail.com)
+I’m **Divyanshu**, a cybersecurity student at Chandigarh University. I build macOS utilities and research how AI systems respond to encoded inputs.
 
-</div>
+## 01　Two rings. Two different jobs.
 
-## Hi, I’m Divyanshu.
+![Animated interface sketches of Radial App Switcher and SystemRing cycling through their controls](./rings.gif)
 
-I study cybersecurity at Chandigarh University. I build tools that make hidden behavior visible, from the way a model handles encoded text to the way a Mac responds when you switch apps.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Selected work
+### [Radial App Switcher ↗](https://github.com/harmless-bot/radial-app-switcher)
 
-| Project | What you can explore |
+Hold **Fn**, point at an app and release. The ring stretches toward your selection. Type to search or use the arrow keys when your hands are on the keyboard.
+
+`Swift`　`macOS 15+`　`v1.0.0`
+
+</td>
+<td width="50%" valign="top">
+
+### [SystemRing ↗](https://github.com/harmless-bot/systemring)
+
+Adjust brightness, tile a window or start a focus timer at your pointer. Assign different shortcuts to each app and choose from 22 glass themes.
+
+`Swift`　`macOS 15+`　`v1.2.0`
+
+</td>
+</tr>
+</table>
+
+## 02　From the Mac workbench
+
+**[Music Ball](https://github.com/harmless-bot/A-MUSIC-BALL)** floats above your workspace. Open the player to seek through a track, follow lyrics or save a timestamp.
+
+**[SmartNotchManager](https://github.com/harmless-bot/SmartNotchApp)** switches notch apps when the active window changes. The new **SmartNotch** is in development with a Mod Manager for building and installing extensions. I’m planning an open-source release.
+
+Also in development　 **Smart Dock** · **NotchLink** · **FinderBall**
+
+## 03　Research and experiments
+
+| Question | Project |
 | :--- | :--- |
-| [**Music Ball**](https://github.com/harmless-bot/A-MUSIC-BALL) | A floating Safari music player for macOS. Hover for controls, expand the player and save a moment in a track. |
-| [**HexGuard**](https://github.com/harmless-bot/hexguard) | An interactive companion to my research on encoded prompts and AI safety. |
-| [**SmartNotchManager**](https://github.com/harmless-bot/SmartNotchApp) | A menu bar utility that switches notch apps as your workflow changes. |
-| [**GeneFlow**](https://github.com/harmless-bot/GeneFlow) | Watch a genetic algorithm search for shorter routes, generation by generation. |
+| How do AI systems interpret encoded prompts? | [HexGuard](https://github.com/harmless-bot/hexguard) |
+| How can I make network activity easier to interpret? | [Harmless Monitor](https://github.com/harmless-bot/harmlessmonitor) |
+| What does an evolving route look like across generations? | [GeneFlow](https://github.com/harmless-bot/GeneFlow) |
 
-### On my Mac
-
-**Music Ball** is working. Four more utilities are in development.
-
-```text
-Smart Dock     Group apps by workspace and switch between them.
-SmartNotchX    Build and install mods for an expandable notch.
-NotchLink      Hand files and links between Android and Mac.
-FinderBall     Open folders and organize files from a floating shortcut.
-```
-
-### Tools I reach for
 
 `Rust`  `C++`  `Swift`  `Python`  `TypeScript`  `React`  `Linux`
 

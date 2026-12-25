@@ -6,7 +6,7 @@
   <a href="mailto:divyanshurai922@gmail.com">email</a>
 </p>
 
-<img src="./terminal.svg" width="100%" alt="whoami: Divyanshu Rai, cybersecurity student. Focus: macOS utilities in Swift, LLM encoded-input security, network tooling. Now building SmartNotch.">
+<img src="./terminal.svg" width="100%" alt="whoami: Divyanshu Rai, cybersecurity student. Focus: macOS utilities in Swift, LLM encoded-input security, network tooling. Now building SmartWispr Notch.">
 
 &nbsp;
 
